@@ -1,0 +1,201 @@
+lead_id,created_at,source_system,email_hash,email_domain,country,student_timezone,acquisition_channel,subject,learner_type,device,entry_point,assigned_advisor_id
+L000001,06/30/2025 08:24 PM,partner_feed,79c1d2f71603,outlook.com,AUS,Australia/Sydney,Affiliate,SAT,K-12,Mobile,WhatsApp chat,ADV005
+L000002,01/07/2025 08:20,crm_v1,fbb90fd54607,gmail.com,United Kingdom,Europe/London,Direct,Python,Adult,Mobile,WhatsApp chat,ADV007
+L000003,01/07/2025 10:30,crm_v1,f7c57c25842f,gmail.com,United Arab Emirates,Asia/Dubai,Organic Search,English,K-12,Desktop,WhatsApp chat,ADV004
+L000004,01/07/2025 11:12,crm_v1,18db2c437458,gmail.com,United Arab Emirates,Asia/Dubai,Organic Search,Spanish,K-12,Desktop,WhatsApp chat,ADV011
+L000005,01/07/2025 11:15,crm_v1,e94d30bac0d6,hotmail.com,United States,America/New_York,google_ads,Physics,K-12,Desktop,WhatsApp chat,ADV008
+L000006,2025-07-01T05:54:04Z,web,d2dc994a4523,gmail.com,United States,America/New_York,Google Ads,Physics,K-12,Desktop,Enquiry form,ADV007
+L000007,07/01/2025 02:20 AM,partner_feed,5266edacf17d,gmail.com,United Kingdom,Europe/London,Affiliate,Math,,Mobile,Enquiry form,ADV012
+L000008,2025-07-01T06:26:48Z,web,347248dd3adc,hotmail.com,Australia,Australia/Melbourne,Paid Social,Spanish,K-12,Mobile,Enquiry form,ADV005
+L000009,01/07/2025 12:00,crm_v1,2580717b9463,gmail.com,Australia,Australia/Sydney,Paid Search,Math,K-12,Desktop,Callback request,ADV004
+L000010,01/07/2025 12:02,crm_v1,4885885ada17,hotmail.com,United Arab Emirates,Asia/Dubai,Organic Search,Chemistry,College,Desktop,Callback request,ADV007
+L000011,01/07/2025 13:39,crm_v1,0de894dc708d,gmail.com,India,Asia/Kolkata,Referral,Spanish,Adult,Desktop,WhatsApp chat,ADV005
+L000012,2025-07-01T08:14:55Z,web,a091c2230609,gmail.com,Singapore,Asia/Singapore,Referral,SAT,K-12,Mobile,Enquiry form,ADV021
+L000013,2025-07-01T08:30:34Z,web,acb617a1d890,gmail.com,Canada,America/Toronto,Paid Search,Computer Science,K-12,Desktop,Enquiry form,
+L000014,2025-07-01T09:13:14Z,web,c4978c8d94e2,gmail.com,Singapore,Asia/Singapore,Organic Search,Computer Science,,Mobile,Enquiry form,ADV021
+L000015,2025-07-01T09:25:04Z,web,de8d140ccc42,gmail.com,Singapore,Asia/Singapore,Direct,AP Calculus,K-12,Mobile,Enquiry form,ADV015
+L000016,2025-07-01T09:38:40Z,web,4a372bfd5231,gmail.com,United Arab Emirates,Asia/Dubai,Paid Search,AP Calculus,K-12,Mobile,Enquiry form,ADV020
+L000017,2025-07-01T09:43:34Z,web,a99729ac508f,gmail.com,United States,America/Denver,Paid Social,Math,K-12,Mobile,Enquiry form,ADV018
+L000018,01/07/2025 15:19,crm_v1,6e46a79a5869,gmail.com,United Kingdom,Europe/London,Paid Search,French,Adult,Mobile,WhatsApp chat,ADV014
+L000019,2025-07-01T10:06:40Z,web,e139af24c0c6,hotmail.com,United Arab Emirates,Asia/Dubai,Paid Search,Physics,K-12,Desktop,Enquiry form,ADV021
+L000020,01/07/2025 15:58,crm_v1,b2cc32427381,gmail.com,United Kingdom,Europe/London,Organic Search,Physics,College,Mobile,Callback request,ADV014
+L000021,2025-07-01T10:50:25Z,web,0d95ae101423,gmail.com,Australia,Australia/Sydney,Paid Social,Computer Science,Adult,Mobile,Enquiry form,ADV018
+L000022,2025-07-01T11:15:20Z,web,cd082dfe7b69,icloud.com,Canada,America/Toronto,Organic Search,Spanish,Adult,Mobile,Enquiry form,ADV021
+L000023,2025-07-01T11:33:20Z,web,87f7a49ce432,gmail.com,india ,Asia/Kolkata,Paid Social,Guitar,K-12,Mobile,Enquiry form,ADV014
+L000024,2025-07-01T11:41:57Z,web,6bc15f910d61,outlook.com,AUS,Australia/Sydney,Paid Search,Physics,College,Desktop,Enquiry form,ADV018
+L000025,2025-07-01T11:59:11Z,web,6a3ffc83bdde,gmail.com,Australia,Australia/Perth,SEO,SAT,K-12,Desktop,Enquiry form,ADV015
+L000025,2025-07-01T11:59:11Z,web,6a3ffc83bdde,gmail.com,Australia,Australia/Perth,SEO,SAT,K-12,Desktop,Enquiry form,ADV015
+L000026,2025-07-01T12:09:11Z,web,32ebffcaa509,gmail.com,United Kingdom,Europe/London,Organic Search,Physics,College,Mobile,Enquiry form,ADV021
+L000027,2025-07-01T12:26:27Z,web,cc0900903361,outlook.com,United States,America/New_York,SEO,Piano,K-12,Mobile,Enquiry form,ADV018
+L000028,2025-07-01T12:36:16Z,web,bf1c153b06a5,gmail.com,Australia,Australia/Sydney,Direct,Chemistry,K-12,Mobile,Enquiry form,ADV015
+L000029,2025-07-01T12:51:24Z,web,e1bc9fb285a3,gmail.com,United States,America/Chicago,Paid Search,Biology,College,Mobile,Enquiry form,ADV014
+L000030,07/01/2025 09:05 AM,partner_feed,bada934131c0,gmail.com,United States,America/New_York,Affiliate,Singing,Adult,Mobile,Enquiry form,ADV020
+L000031,2025-07-01T13:07:07Z,web,354c2c6fe5cf,gmail.com,United Arab Emirates,Asia/Dubai,Direct,AP Calculus,K-12,Mobile,Enquiry form,ADV021
+L000032,2025-07-01T13:08:11Z,web,c8b478beb1b3,icloud.com,US,America/New_York,Paid Search,Biology,K-12,Mobile,Enquiry form,ADV018
+L000033,01/07/2025 18:39,crm_v1,042736b3e410,gmail.com,United States,America/New_York,Organic Search,Guitar,Adult,Mobile,WhatsApp chat,ADV015
+L000034,2025-07-01T13:33:23Z,web,a8f5860cdf0d,gmail.com,United States,America/Chicago,(direct),Mathematics,K-12,Desktop,Enquiry form,ADV014
+L000035,2025-07-01T13:50:31Z,web,3d6b29a67994,gmail.com,United States,America/New_York,Organic Search,French,K-12,Desktop,Enquiry form,ADV027
+L000036,2025-07-01T13:55:42Z,web,aaaa5133be1a,gmail.com,United States,America/New_York,Organic Search,Spanish,Adult,Mobile,Enquiry form,ADV034
+L000037,01/07/2025 19:26,crm_v1,7ed48dc9867e,gmail.com,India,Asia/Kolkata,Instagram,Math,K-12,Desktop,WhatsApp chat,ADV015
+L000038,01/07/2025 19:50,crm_v1,bc4b85e468e7,gmail.com,India,Asia/Kolkata,Google Ads,French,College,Mobile,WhatsApp chat,ADV018
+L000039,2025-07-01T15:41:54Z,web,1b3715b034a3,gmail.com,United Kingdom,Europe/London,Paid Search,Physics,College,Desktop,Enquiry form,ADV034
+L000040,2025-07-01T15:53:34Z,web,b400911bd346,gmail.com,United Arab Emirates,Asia/Dubai,Paid Social,Math,K-12,Mobile,Enquiry form,ADV032
+L000041,01/07/2025 21:24,crm_v1,8c21eb8ba732,gmail.com,India,Asia/Kolkata,Direct,Guitar,Adult,Mobile,WhatsApp chat,ADV027
+L000042,2025-07-01T16:39:42Z,web,1e472a8ca7e0,gmail.com,United States,America/Chicago,Organic Search,Math,K-12,Mobile,Enquiry form,ADV025
+L000043,01/07/2025 22:17,crm_v1,325202f9a9c9,gmail.com,United States,America/New_York,Organic Search,Physics,,Mobile,Callback request,ADV027
+L000044,01/07/2025 22:41,crm_v1,6668a9e8fdf7,gmail.com,United States,America/Los_Angeles,Paid Search,Spanish,K-12,Mobile,WhatsApp chat,
+L000045,2025-07-01T17:18:52Z,web,4334fecd3903,gmail.com,United Kingdom,Europe/London,Organic Search,SAT,K-12,Desktop,Enquiry form,ADV032
+L000046,2025-07-01T17:25:11Z,web,4334fecd3903,gmail.com,United Kingdom,Europe/London,Organic Search,SAT,K-12,,Enquiry form,ADV032
+L000047,2025-07-01T17:31:23Z,web,92e710f3f906,gmail.com,United States,America/New_York,Paid Search,Computer Science,College,Mobile,Enquiry form,ADV023
+L000048,01/07/2025 23:02,crm_v1,e9be819b40d6,gmail.com,United States,America/Chicago,Organic Search,Math,K-12,Mobile,WhatsApp chat,ADV034
+L000049,01/07/2025 23:07,crm_v1,d6720592cc8c,icloud.com,United States,America/New_York,fb_ads,Biology,K-12,Mobile,WhatsApp chat,ADV027
+L000050,2025-07-01T17:39:42Z,web,1ebc50078ee8,gmail.com,United States,America/New_York,Paid Search,Spanish,K-12,Desktop,Enquiry form,ADV026
+L000051,01/07/2025 23:12,crm_v1,3a5025e72172,gmail.com,United States,America/Chicago,Paid Search,Piano,College,Mobile,Callback request,ADV032
+L000052,2025-07-01T17:44:28Z,web,0ac098c54bce,gmail.com,United States,America/Denver,Organic Search,Python,K-12,Desktop,Enquiry form,ADV023
+L000053,2025-07-01T17:48:20Z,web,2fc64fa61644,gmail.com,United States,America/New_York,SEO,Spanish,K-12,Desktop,Enquiry form,ADV025
+L000054,01/07/2025 23:21,crm_v1,01029ae95116,gmail.com,United States,America/New_York,Direct,Piano,K-12,Mobile,Callback request,ADV034
+L000055,2025-07-01T17:57:47Z,web,94ab02049c47,gmail.com,United States,America/Chicago,,Python,College,Mobile,Enquiry form,ADV026
+L000056,2025-07-01T18:30:09Z,web,b106621214ec,gmail.com,United Kingdom,Europe/London,Referral,Math,College,Mobile,Enquiry form,ADV032
+L000057,2025-07-01T19:04:12Z,web,8bb263512338,gmail.com,United States,America/Chicago,Paid Search,Spanish,K-12,Mobile,Enquiry form,ADV025
+L000058,2025-07-01T19:14:19Z,web,89bc4f300b41,gmail.com,united states,America/Los_Angeles,Paid Search,Math,,Mobile,Enquiry form,ADV023
+L000059,2025-07-01T19:36:40Z,web,ddf3291bc5a5,gmail.com,United States,America/Chicago,Paid Search,Chemistry,K-12,Mobile,Enquiry form,ADV034
+L000060,2025-07-01T19:45:15Z,web,27158c6f2316,gmail.com,United States,America/Los_Angeles,Organic Search,Piano,K-12,Mobile,Enquiry form,ADV025
+L000061,02/07/2025 01:51,crm_v1,21adc2dfc689,gmail.com,United Kingdom,Europe/London,Organic Search,math ,Adult,Desktop,Callback request,ADV023
+L000062,2025-07-01T20:30:48Z,web,4806de8135d4,icloud.com,UK,Europe/London,(direct),Chemistry,K-12,Mobile,Enquiry form,ADV026
+L000063,2025-07-01T20:31:35Z,web,97a821e10a68,gmail.com,US,America/New_York,Organic Search,Math,K-12,Mobile,Enquiry form,ADV032
+L000064,2025-07-01T20:45:57Z,web,1cbfe2bb2b93,gmail.com,United States,America/Los_Angeles,Organic Search,Math,K-12,Mobile,Enquiry form,ADV025
+L000065,02/07/2025 02:24,crm_v1,2cf1d3e2c2dd,gmail.com,United States,America/Chicago,PAID SEARCH,Physics,K-12,Mobile,WhatsApp chat,ADV027
+L000066,2025-07-01T21:05:11Z,web,6138d4b6043c,hotmail.com,United States,America/New_York,Paid Social,Maths,K-12,Mobile,Enquiry form,ADV026
+L000067,2025-07-01T21:22:57Z,web,2375411fbce6,gmail.com,United States,America/New_York,Organic Search,English,Adult,,Enquiry form,ADV023
+L000068,2025-07-01T21:39:44Z,web,969e672f1b82,hotmail.com,United States,America/Denver,Organic Search,Physics,Adult,Mobile,Enquiry form,ADV034
+L000069,2025-07-01T21:40:57Z,web,b15d4a1df9e5,yahoo.com,United States,America/New_York,Instagram,Chemistry,K-12,Mobile,Enquiry form,ADV027
+L000070,07/01/2025 05:41 PM,partner_feed,7d1219ba73e2,gmail.com,United States,America/Chicago,Affiliate,Math,K-12,Mobile,WhatsApp chat,ADV032
+L000071,2025-07-01T21:58:16Z,web,c84d2c3a26dc,icloud.com,United States,America/New_York,(direct),Python,K-12,Desktop,Enquiry form,ADV027
+L000072,2025-07-01T22:14:52Z,web,2326eacef501,hotmail.com,United States,America/Los_Angeles,Direct,SAT Prep,College,Mobile,Enquiry form,ADV026
+L000073,2025-07-01T22:18:11Z,web,5c90a5d957f1,icloud.com,Canada,America/Toronto,Paid Search,Math,K-12,Desktop,Enquiry form,ADV034
+L000074,2025-07-01T22:21:10Z,web,00dd74b63049,gmail.com,United States,America/New_York,Paid Search,Physics,College,Mobile,Enquiry form,ADV025
+L000075,02/07/2025 04:03,crm_v1,261506568ca6,gmail.com,United States,America/New_York,SEO,French,K-12,Desktop,WhatsApp chat,ADV007
+L000076,07/01/2025 07:04 PM,partner_feed,04695efb02f1,gmail.com,United States,America/New_York,Affiliate,Math,College,Mobile,Enquiry form,ADV001
+L000077,2025-07-01T23:10:48Z,web,e8935b5ba2b7,gmail.com,United Kingdom,Europe/London,Paid Social,AP Calculus,K-12,Mobile,Enquiry form,ADV005
+L000078,2025-07-01T23:28:17Z,web,450bc23da706,gmail.com,United States,America/New_York,Paid Search,Physics,K-12,Mobile,Enquiry form,ADV011
+L000079,2025-07-01T23:31:31Z,web,a558c2aaa0ba,gmail.com,United States,America/Chicago,Organic Search,Python,College,Mobile,Enquiry form,ADV003
+L000080,02/07/2025 05:23,crm_v1,75ed55e8714d,gmail.com,United States,America/New_York,Referral,Guitar,K-12,,WhatsApp chat,ADV008
+L000081,02/07/2025 05:28,crm_v1,e63f55d3f583,hotmail.com,United States,America/Chicago,referral,Math,K-12,Desktop,WhatsApp chat,ADV003
+L000082,02/07/2025 05:38,crm_v1,1109b1add0a3,gmail.com,Canada,America/Toronto,Organic Search,English,K-12,Mobile,WhatsApp chat,ADV005
+L000083,07/01/2025 08:20 PM,partner_feed,59ac490405d3,gmail.com,United States,America/Chicago,Affiliate,Computer Science,Adult,Mobile,WhatsApp chat,ADV008
+L000084,2025-07-02T00:20:52Z,web,d145a80dd8b2,icloud.com,United States,America/Chicago,Direct,Spanish,,Mobile,Enquiry form,ADV003
+L000085,02/07/2025 05:54,crm_v1,827bf4faf7a7,icloud.com,United States,America/Los_Angeles,Organic Search,Math,K-12,Mobile,WhatsApp chat,ADV011
+L000086,2025-07-02T00:31:20Z,web,68ceafa2161d,gmail.com,United States,America/Chicago,Direct,French,K-12,Desktop,Enquiry form,ADV008
+L000087,02/07/2025 06:03,crm_v1,1edf456f0f28,gmail.com,United States,America/New_York,Paid Social,Spanish,Adult,Mobile,Callback request,ADV005
+L000088,02/07/2025 06:08,crm_v1,dac3a1c2d415,gmail.com,United States,America/New_York,Organic Search,French,Adult,Mobile,WhatsApp chat,ADV007
+L000089,2025-07-02T00:53:29Z,web,f2cfe390a492,gmail.com,India,Asia/Kolkata,Paid Social,Spanish,K-12,Mobile,Enquiry form,ADV003
+L000090,2025-07-02T01:17:44Z,web,3af1a4cbc37d,yahoo.com,United States,America/Chicago,Direct,Computer Science,College,Desktop,Enquiry form,ADV001
+L000091,2025-07-02T01:29:46Z,web,80c7866cf133,gmail.com,Canada,America/Toronto,Paid Search,SAT,K-12,Desktop,Enquiry form,ADV008
+L000092,02/07/2025 07:12,crm_v1,97c21b793349,gmail.com,United States,America/New_York,Paid Social,SAT,K-12,Mobile,Callback request,ADV011
+L000093,2025-07-02T02:06:25Z,web,3563eba84fc1,outlook.com,United States,America/Los_Angeles,PAID SEARCH,Math,K-12,Mobile,Enquiry form,ADV001
+L000094,2025-07-02T02:16:23Z,web,16adcccd7d2d,gmail.com,canada,America/Toronto,Paid Search,AP Calculus AB,K-12,Desktop,Enquiry form,ADV005
+L000095,2025-07-02T02:24:48Z,web,f70179110607,gmail.com,United States,America/Los_Angeles,Organic Search,Piano,Adult,Mobile,Enquiry form,ADV011
+L000096,2025-07-02T02:25:56Z,web,9f32c29b4f6b,gmail.com,united states,America/New_York,Direct,Maths,K-12,Mobile,Enquiry form,
+L000097,2025-07-02T02:26:16Z,web,322a9af841ea,gmail.com,United States,America/New_York,Organic Search,Computer Science,College,Desktop,Enquiry form,ADV005
+L000098,02/07/2025 08:20,crm_v1,380b6c596ac4,icloud.com,United States,America/Chicago,Organic Search,Python,K-12,Mobile,WhatsApp chat,ADV001
+L000099,07/01/2025 11:26 PM,partner_feed,731f3a2f7d6f,outlook.com,India,Asia/Kolkata,Affiliate,Chemistry,K-12,Mobile,Enquiry form,ADV003
+L000100,02/07/2025 08:59,crm_v1,67167a17d3ac,gmail.com,United States,America/Chicago,Referral,SAT,K-12,Desktop,WhatsApp chat,ADV011
+L000101,2025-07-02T03:33:12Z,web,7bb8c39fd982,outlook.com,USA,America/New_York,Organic Search,Spanish,Adult,Desktop,Enquiry form,ADV005
+L000102,02/07/2025 09:22,crm_v1,c66e513e9c3e,yahoo.com,United States,America/Los_Angeles,Paid Social,Computer Science,College,Desktop,WhatsApp chat,ADV003
+L000103,07/02/2025 01:06 AM,partner_feed,c6556dcfd29f,icloud.com,USA,America/Chicago,affiliate,Math,K-12,Desktop,Enquiry form,ADV003
+L000104,2025-07-02T05:26:30Z,web,e994d8823ce3,gmail.com,United States,America/Chicago,Paid Social,Chemistry,Adult,Mobile,Enquiry form,ADV007
+L000105,2025-07-02T05:36:51Z,web,d35c1421d021,outlook.com,Australia,Australia/Melbourne,Organic Search,Computer Science,K-12,Desktop,Enquiry form,
+L000106,2025-07-02T05:55:59Z,web,997010699aeb,gmail.com,United States,America/New_York,facebook,Biology,K-12,Mobile,Enquiry form,ADV001
+L000107,2025-07-02T06:15:02Z,web,f6472996ff94,gmail.com,United Arab Emirates,Asia/Dubai,Organic Search,Math,College,Mobile,Enquiry form,ADV011
+L000108,2025-07-02T06:36:39Z,web,b5ee904ed431,gmail.com,India,Asia/Kolkata,Referral,French,K-12,Desktop,Enquiry form,ADV003
+L000109,2025-07-02T07:23:13Z,web,41a8a3a67f2a,gmail.com,AUS,Australia/Sydney,Paid Search,Biology,K-12,Mobile,Enquiry form,ADV003
+L000110,02/07/2025 13:20,crm_v1,f411f76cecf4,outlook.com,United States,America/Denver,Paid Search,Spanish,,Desktop,WhatsApp chat,ADV007
+L000111,2025-07-02T08:56:46Z,web,53d61bbe561c,gmail.com,India,Asia/Kolkata,Direct,Guitar,Adult,Mobile,Enquiry form,ADV020
+L000112,07/02/2025 05:30 AM,partner_feed,1217d554d675,outlook.com,United Kingdom,Europe/London,Affiliate,Spanish,College,Desktop,Enquiry form,ADV021
+L000113,02/07/2025 15:12,crm_v1,5126ea938c02,yahoo.com,Australia,Australia/Sydney,Referral,Singing,Adult,Desktop,WhatsApp chat,ADV014
+L000114,07/02/2025 06:39 AM,partner_feed,94ce619405ac,yahoo.com,India,Asia/Kolkata,Affiliate,Math,K-12,Mobile,WhatsApp chat,ADV014
+L000115,02/07/2025 16:24,crm_v1,518e7be3b3a5,gmail.com,Australia,Australia/Melbourne,Paid Search,English,Adult,Desktop,Callback request,ADV020
+L000116,2025-07-02T11:06:02Z,web,bc7ede7f3bf6,yahoo.com,Australia,Australia/Sydney,Paid Search,Chemistry,K-12,Mobile,Enquiry form,ADV021
+L000117,2025-07-02T11:36:08Z,web,a31d4e2e6929,gmail.com,United States,America/New_York,Organic Search,AP Calculus,College,Desktop,Enquiry form,ADV020
+L000118,2025-07-02T11:50:36Z,web,0de582904f47,yahoo.com,United States,America/Chicago,Referral,Piano,K-12,Mobile,Enquiry form,
+L000119,2025-07-02T12:09:10Z,web,ad26e796ce18,gmail.com,Singapore,Asia/Singapore,Referral,Math,K-12,,Enquiry form,ADV021
+L000120,2025-07-02T12:14:43Z,web,a405b25c32e4,gmail.com,Singapore,Asia/Singapore,organic,Math,K-12,Desktop,Enquiry form,ADV014
+L000121,02/07/2025 17:58,crm_v1,f0cb6ce6ed15,yahoo.com,India,Asia/Kolkata,Direct,Chemistry,K-12,Desktop,Callback request,ADV020
+L000122,2025-07-02T12:42:40Z,web,7f884c1715d4,gmail.com,India,Asia/Kolkata,Organic Search,Guitar,Adult,Mobile,Enquiry form,ADV021
+L000123,2025-07-02T13:12:27Z,web,b72bcfc5e832,gmail.com,United States,America/Chicago,Referral,Singing,Adult,Mobile,Enquiry form,ADV020
+L000124,2025-07-02T13:23:46Z,web,426c2ade7cfa,gmail.com,AU,Australia/Sydney,Direct,Chemistry,K-12,Desktop,Enquiry form,ADV027
+L000125,2025-07-02T13:29:59Z,web,131d62449d69,gmail.com,India,Asia/Kolkata,Organic search ,French,K-12,Desktop,Enquiry form,ADV025
+L000126,2025-07-02T13:45:50Z,web,f130ba185b39,gmail.com,United States,America/Chicago,Organic Search,SAT,K-12,Desktop,Enquiry form,ADV030
+L000127,07/02/2025 09:50 AM,partner_feed,d1b111dffef3,hotmail.com,India,Asia/Kolkata,affiliate,Singing,K-12,Desktop,Enquiry form,ADV023
+L000128,2025-07-02T14:01:47Z,web,7ea301d604f3,gmail.com,United States,America/Chicago,Paid Social,Chemistry,K-12,Mobile,Enquiry form,ADV022
+L000129,02/07/2025 19:45,crm_v1,b698f74902e7,yahoo.com,United Kingdom,Europe/London,Organic Search,Piano,K-12,Mobile,WhatsApp chat,ADV032
+L000130,2025-07-02T14:47:19Z,web,bedc1598b515,outlook.com,United States,America/New_York,Direct,Spanish,K-12,Mobile,Enquiry form,ADV029
+L000131,02/07/2025 20:39,crm_v1,a5433af509bb,gmail.com,United States,America/New_York,Meta Ads,Python,K-12,Mobile,WhatsApp chat,ADV026
+L000132,07/02/2025 11:48 AM,partner_feed,b9985de76965,gmail.com,CA,America/Toronto,Affiliate,Guitar,Adult,Mobile,WhatsApp chat,ADV030
+L000133,2025-07-02T16:33:32Z,web,75a3387a1e4e,gmail.com,U.S.,America/New_York,Paid Social,Computer Science,K-12,Desktop,Enquiry form,ADV029
+L000134,2025-07-02T16:34:31Z,web,bfc009f5b725,outlook.com,IN,Asia/Kolkata,Organic Search,Piano,K-12,Mobile,Enquiry form,ADV023
+L000135,2025-07-02T16:48:02Z,web,708f82b5c017,yahoo.com,UAE,Asia/Dubai,SEO,SAT Prep,K-12,Mobile,Enquiry form,ADV032
+L000136,2025-07-02T16:52:58Z,web,92e7bbd740e7,icloud.com,United States,America/New_York,Paid Social,SAT,K-12,Desktop,Enquiry form,ADV030
+L000137,2025-07-02T16:57:35Z,web,aa1d1f63c801,icloud.com,United States,America/Los_Angeles,Organic Search,Math,K-12,Desktop,Enquiry form,ADV025
+L000138,07/02/2025 01:16 PM,partner_feed,955900ec4ad8,gmail.com,United Arab Emirates,Asia/Dubai,Affiliate,Biology,K-12,Mobile,Enquiry form,ADV034
+L000139,02/07/2025 22:52,crm_v1,227629d1fe31,icloud.com,United States,America/Chicago,Organic Search,Math,K-12,Desktop,WhatsApp chat,ADV022
+L000140,2025-07-02T17:37:16Z,web,1a4e1e8e8196,gmail.com,United States,America/New_York,Direct,Python,K-12,Mobile,Enquiry form,ADV023
+L000141,2025-07-02T17:44:51Z,web,0c6b2ddeb8f5,gmail.com,U.S.,America/Los_Angeles,Organic Search,Math,K-12,Desktop,Enquiry form,ADV027
+L000142,2025-07-02T17:45:04Z,web,e279c667c4f6,gmail.com,United Arab Emirates,Asia/Dubai,Organic Search,English,Adult,Mobile,Enquiry form,ADV029
+L000143,2025-07-02T17:52:46Z,web,a0d2ceaafc6d,icloud.com,United Arab Emirates,Asia/Dubai,Paid Search,Math,K-12,Mobile,Enquiry form,ADV026
+L000144,02/07/2025 23:24,crm_v1,b31db63e4791,gmail.com,United States,America/Los_Angeles,Refer a friend,Computer Science,K-12,Mobile,WhatsApp chat,ADV030
+L000145,02/07/2025 23:28,crm_v1,1788846a108e,gmail.com,Australia,Australia/Sydney,Paid Search,English,K-12,Mobile,WhatsApp chat,ADV025
+L000146,2025-07-02T18:06:51Z,web,408d4ca6ff8e,gmail.com,United Kingdom,Europe/London,Organic search ,Spanish,,Mobile,Enquiry form,ADV032
+L000147,2025-07-02T18:11:23Z,web,a68ff791585f,icloud.com,United States,America/New_York,Direct,Spanish,K-12,Desktop,Enquiry form,ADV034
+L000148,07/02/2025 02:14 PM,partner_feed,06423200a953,gmail.com,United States,America/New_York,affiliate,Maths,K-12,Desktop,Enquiry form,ADV027
+L000149,07/02/2025 02:34 PM,partner_feed,62448a37c502,hotmail.com,United States,America/New_York,Affiliate,Math,K-12,Desktop,WhatsApp chat,ADV026
+L000150,03/07/2025 00:14,crm_v1,16bdaa5f2758,yahoo.com,United States,America/Chicago,Referral,Piano,K-12,Mobile,Callback request,ADV025
+L000151,2025-07-02T19:08:39Z,web,5e55b439da7b,outlook.com,United States,America/New_York,,Math,K-12,Mobile,Enquiry form,ADV027
+L000152,2025-07-02T19:08:43Z,web,6a43974e53db,gmail.com,United States,America/New_York,Paid Search,Guitar,Adult,Mobile,Enquiry form,ADV034
+L000153,03/07/2025 00:43,crm_v1,a38aa8bdcbe7,outlook.com,United States,America/New_York,Paid Search,SAT,K-12,Desktop,WhatsApp chat,ADV030
+L000154,03/07/2025 00:48,crm_v1,9816a4b7e1fc,gmail.com,U.S.,America/New_York,Paid Search,Math,,Desktop,WhatsApp chat,ADV022
+L000155,2025-07-02T19:31:31Z,web,fcead78adcc5,outlook.com,United States,America/Chicago,Organic Search,Math,K-12,Desktop,Enquiry form,ADV029
+L000156,2025-07-02T19:33:13Z,web,68644231f80a,gmail.com,United Kingdom,Europe/London,Paid Search,Math,K-12,Mobile,Enquiry form,ADV032
+L000157,2025-07-02T19:38:00Z,web,888e22922d61,gmail.com,United States,America/Chicago,Organic Search,Math,College,Mobile,Enquiry form,ADV026
+L000158,03/07/2025 01:55,crm_v1,a2c789975bef,gmail.com,United States,America/New_York,Direct,Math,K-12,Mobile,WhatsApp chat,ADV032
+L000159,2025-07-02T20:46:31Z,web,da9a10f2c335,gmail.com,United States,America/New_York,Paid Search,Computer Science,Adult,,Enquiry form,ADV029
+L000160,07/02/2025 04:50 PM,partner_feed,cc8088248e67,icloud.com,united kingdom ,Europe/London,Affiliate,Guitar,Adult,Mobile,Enquiry form,ADV030
+L000161,2025-07-02T20:55:20Z,web,47fac341b333,gmail.com,United States,America/Chicago,Direct,Spanish,Adult,Desktop,Enquiry form,ADV023
+L000162,2025-07-02T21:14:25Z,web,06d9e9ec6505,gmail.com,United Kingdom,Europe/London,Meta Ads,computer science,College,Mobile,Enquiry form,ADV022
+L000163,2025-07-02T21:17:34Z,web,e6f468c884ae,icloud.com,United States,America/Chicago,Direct,Math,K-12,Desktop,Enquiry form,
+L000164,07/02/2025 05:24 PM,partner_feed,5b0d3daf56b3,outlook.com,United States,America/Chicago,Affiliate,AP Calculus,K-12,Mobile,Enquiry form,ADV027
+L000165,2025-07-02T21:31:03Z,web,54aa53f8eeff,outlook.com,Canada,America/Vancouver,referral,French,Adult,Desktop,Enquiry form,ADV034
+L000166,03/07/2025 03:14,crm_v1,9e40fc7d6f87,gmail.com,United States,America/New_York,Direct,Biology,K-12,Mobile,WhatsApp chat,ADV026
+L000167,2025-07-02T21:49:39Z,web,62548540a971,gmail.com,United States,America/Chicago,Paid Search,ACT,K-12,Mobile,Enquiry form,ADV025
+L000168,03/07/2025 03:19,crm_v1,991deb5ac7fd,gmail.com,United States,America/New_York,google_ads,Chemistry,K-12,Mobile,WhatsApp chat,ADV030
+L000169,2025-07-02T22:19:08Z,web,f3e5fd7b6671,hotmail.com,United States,America/New_York,Direct,Math,College,Mobile,Enquiry form,ADV029
+L000170,03/07/2025 04:09,crm_v1,71727c770742,hotmail.com,United States,America/Los_Angeles,Organic Search,Chemistry,Adult,Mobile,Callback request,
+L000171,2025-07-02T22:41:42Z,web,afcb33d2a698,gmail.com,United States,America/Chicago,Organic Search,Chemistry,K-12,Mobile,Enquiry form,ADV007
+L000172,2025-07-02T22:52:40Z,web,87b867606c84,gmail.com,United States,America/New_York,SEO,SAT,K-12,Mobile,Enquiry form,ADV008
+L000173,2025-07-02T23:16:59Z,web,347f19618d53,gmail.com,United States,America/New_York,Paid Social,SAT,K-12,Mobile,Enquiry form,ADV003
+L000174,03/07/2025 04:54,crm_v1,e8aee37d6723,gmail.com,United States,America/Chicago,,Physics,,Mobile,Callback request,ADV004
+L000175,03/07/2025 05:06,crm_v1,aa52d5413b20,gmail.com,Canada,America/Toronto,,Piano,K-12,Mobile,WhatsApp chat,ADV005
+L000176,2025-07-02T23:38:14Z,web,dab01576388b,gmail.com,United States,America/Los_Angeles,Paid Search,Spanish,Adult,Mobile,Enquiry form,ADV001
+L000177,2025-07-02T23:48:57Z,web,94fc85e1e3f2,gmail.com,Canada,America/Toronto,Paid Social,Computer Science,Adult,Mobile,Enquiry form,ADV011
+L000178,03/07/2025 05:20,crm_v1,9164d8321e8d,gmail.com,United States,America/Chicago,Paid Search,Python,College,Mobile,WhatsApp chat,ADV012
+L000179,07/02/2025 08:10 PM,partner_feed,66aab88e7f8a,gmail.com,united states,America/Chicago,Partner,Computer Science,Adult,Mobile,WhatsApp chat,ADV003
+L000180,2025-07-03T00:11:25Z,web,dc80f28bb8d7,icloud.com,Canada,America/Toronto,Organic Search,Physics,K-12,Mobile,Enquiry form,ADV012
+L000181,2025-07-03T00:34:32Z,web,d8d23893934f,outlook.com,United States,America/New_York,Direct,Chemistry,College,Mobile,Enquiry form,ADV011
+L000182,2025-07-03T00:57:43Z,web,65c7aceed456,yahoo.com,U.S.,America/New_York,Paid Social,Spanish,Adult,Mobile,Enquiry form,ADV007
+L000183,2025-07-03T01:17:04Z,web,80188bb606c8,outlook.com,United States,America/Denver,direct,French,K-12,Desktop,Enquiry form,ADV008
+L000184,2025-07-03T01:18:33Z,web,5e55664af03f,gmail.com,USA,America/New_York,Organic Search,English,K-12,Mobile,Enquiry form,ADV001
+L000185,03/07/2025 06:53,crm_v1,b7a00c53ec26,gmail.com,United States,America/New_York,Direct,Computer Science,,Desktop,WhatsApp chat,ADV012
+L000186,2025-07-03T01:39:32Z,web,9f437c6f5ddb,gmail.com,United States,America/New_York,Paid Search,Guitar,K-12,Desktop,Enquiry form,ADV011
+L000187,2025-07-03T01:44:02Z,web,bce30d511cfb,gmail.com,United States,America/New_York,Refer a friend,Spanish,Adult,Desktop,Enquiry form,ADV001
+L000188,03/07/2025 07:17,crm_v1,9431512def80,gmail.com,United States,America/New_York,Referral,Computer Science,K-12,Desktop,WhatsApp chat,ADV007
+L000189,2025-07-03T01:51:43Z,web,0808682fb0aa,gmail.com,Australia,Australia/Sydney,Organic Search,Computer Science,College,Mobile,Enquiry form,ADV012
+L000190,03/07/2025 07:21,crm_v1,71acd4a0b290,outlook.com,Singapore,Asia/Singapore,Organic Search,Piano,K-12,Desktop,WhatsApp chat,ADV003
+L000191,2025-07-03T01:59:19Z,web,3fb61cb495f6,hotmail.com,United States,America/Chicago,Paid Social,French,K-12,Mobile,Enquiry form,ADV008
+L000192,03/07/2025 07:30,crm_v1,f647a4653e02,gmail.com,United States,America/Denver,Organic Search,AP Calculus,K-12,Mobile,WhatsApp chat,ADV004
+L000193,2025-07-03T02:01:13Z,web,8ecabe150513,gmail.com,Canada,America/Vancouver,Organic Search,Spanish,Adult,Mobile,Enquiry form,ADV005
+L000194,2025-07-03T02:05:25Z,web,704a038577c0,yahoo.com,United States,America/New_York,Paid Social,SAT,K-12,Mobile,Enquiry form,ADV007
+L000195,2025-07-03T02:40:10Z,web,06423200a953,outlook.com,United States,America/New_York,direct,math ,K-12,Desktop,Enquiry form,ADV027
+L000196,2025-07-03T03:05:44Z,web,1dbb974f7696,gmail.com,united states,America/Los_Angeles,Paid Search,Physics,K-12,Mobile,Enquiry form,
+L000197,03/07/2025 09:15,crm_v1,17c55d9bfd28,icloud.com,Canada,America/Vancouver,Paid Search,Biology,College,Mobile,WhatsApp chat,ADV012
+L000198,03/07/2025 09:21,crm_v1,99aac669cdb8,gmail.com,Canada,America/Edmonton,Organic Search,Physics,,Desktop,WhatsApp chat,ADV003
+L000199,2025-07-03T04:11:14Z,web,f2dd15f05444,gmail.com,Singapore,Asia/Singapore,Paid Search,Spanish,Adult,,Enquiry form,ADV007

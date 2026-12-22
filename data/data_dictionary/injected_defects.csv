@@ -1,0 +1,22 @@
+defect,rows_injected
+contact_log: attempt stamped before lead creation (dialler clock skew),257
+contact_log: call duration over 4 hours (line not released),70
+contact_log: exact duplicate rows,524
+contact_log: orphan lead_id,107
+leads: exact duplicate rows,501
+leads: internal QA test records,64
+leads: missing channel,1078
+leads: missing device,2216
+leads: missing learner type,3580
+leads: resubmitted enquiries (same email + subject within 72h),1036
+"leads: timestamps in IST, DD/MM/YYYY (crm_v1)",2270
+"leads: timestamps in US Eastern, MM/DD/YYYY (partner_feed)",4060
+payments: amount captured in minor units (x100),32
+payments: amount stored as text with symbol or commas,293
+payments: discount stored as percent text,260
+"payments: duplicate gateway webhook (same reference, new payment_id)",51
+payments: failed attempts (must not count as revenue),415
+payments: missing currency,41
+trials: exact duplicate rows,178
+trials: rating stored as 0 instead of blank,369
+trials: scheduled year not rolled over in January,34
