@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Trial Funnel Dashboard</title>
+<style>
+:root{color-scheme:light;--page:#f9f9f9;--card:#fff;--ink:#191919;--ink2:#666;--grid:#e7e7e7;--axis:#c2c2c2;--ring:rgba(11,11,11,.10);--s1:#257de0;--s2:#f47230;--mute:#c9ced6;--gap:rgba(220,60,61,.10);--bad:#b42318;--good:#006c10;--track:#cce3fd;--hover:rgba(37,125,224,.08)}
+@media (prefers-color-scheme:dark){:root:where(:not([data-theme="light"])){color-scheme:dark;--page:#0b0b0b;--card:#191919;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--axis:#474747;--ring:rgba(255,255,255,.10);--s1:#338ced;--s2:#e76624;--mute:#4b5059;--gap:rgba(220,60,61,.20);--bad:#f08a80;--good:#53c556;--track:#0e3d7e;--hover:rgba(51,140,237,.14)}}
+:root[data-theme="dark"]{color-scheme:dark;--page:#0b0b0b;--card:#191919;--ink:#efefef;--ink2:#9c9c9c;--grid:#303030;--axis:#474747;--ring:rgba(255,255,255,.10);--s1:#338ced;--s2:#e76624;--mute:#4b5059;--gap:rgba(220,60,61,.20);--bad:#f08a80;--good:#53c556;--track:#0e3d7e;--hover:rgba(51,140,237,.14)}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--ink);font:14px/1.45 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:1240px;margin:0 auto;padding:24px 20px 40px}h1{font-size:24px;line-height:1.25;margin:0 0 4px;letter-spacing:-.01em}h2{font-size:15px;margin:0;line-height:1.35}
+.sub{color:var(--ink2);margin:0;max-width:78ch}.filters{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:18px 0 14px}
+.filters label{display:grid;gap:4px;font-size:12px;color:var(--ink2)}select,button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--axis);border-radius:8px;padding:7px 10px;min-height:36px}button{cursor:pointer}button:hover{background:var(--hover)}
+select:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--s1);outline-offset:2px}
+.kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}.card{background:var(--card);border-radius:12px;box-shadow:0 0 0 1px var(--ring);padding:16px;min-width:0}
+.kpi b{display:block;font-size:26px;font-weight:600;line-height:1.2;margin:2px 0}.kpi span{font-size:12px;color:var(--ink2)}.kpi .d{font-size:12px}.d.bad{color:var(--bad)}.d.good{color:var(--good)}
+.grid{display:grid;grid-template-columns:repeat(12,1fr);gap:12px;margin-top:12px}.c5{grid-column:span 5}.c7{grid-column:span 7}.c6{grid-column:span 6}.c12{grid-column:span 12}
+.top{display:flex;justify-content:space-between;gap:12px;align-items:start;margin-bottom:10px}.top p{margin:2px 0 0;color:var(--ink2);font-size:12.5px}.top button,.seg button{font-size:12px;min-height:28px;padding:3px 9px;border-radius:7px;white-space:nowrap}
+.seg{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:8px}.seg button[aria-pressed=true]{background:var(--s1);border-color:var(--s1);color:#fff}
+svg{display:block;width:100%;height:auto;overflow:visible}svg text{fill:var(--ink2);font-size:12px;font-family:inherit}svg text.v{fill:var(--ink);font-weight:600}svg .hit{fill:transparent}svg g.m:hover .bar,svg g.m:focus .bar{opacity:.8}svg g.m{outline:none}svg g.m:focus-visible .hit{stroke:var(--s1);stroke-width:2}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;font-size:13px}th,td{text-align:right;padding:7px 8px;border-bottom:1px solid var(--grid);font-variant-numeric:tabular-nums;white-space:nowrap}th{color:var(--ink2);font-weight:500;font-size:12px}th:first-child,td:first-child{text-align:left}
+tr.row{cursor:pointer}tr.row:hover,tr.row:focus{background:var(--hover)}td .t{display:inline-block;width:84px;height:8px;border-radius:4px;background:var(--track);vertical-align:middle;margin-left:8px;overflow:hidden}td .t i{display:block;height:100%;background:var(--s1)}
+#tip{position:fixed;pointer-events:none;background:var(--card);color:var(--ink);box-shadow:0 0 0 1px var(--ring),0 6px 20px rgba(0,0,0,.16);border-radius:8px;padding:8px 10px;font-size:12.5px;opacity:0;z-index:9;max-width:260px}#tip b{display:block;font-size:14px}#tip span{color:var(--ink2);display:block}
+.crumb{color:var(--ink2);font-size:13px}.foot{color:var(--ink2);font-size:12.5px;margin-top:18px;max-width:95ch}.empty{color:var(--ink2);padding:24px 0}
+@media (max-width:980px){.kpis{grid-template-columns:repeat(3,1fr)}.c5,.c6,.c7{grid-column:span 12}}@media (max-width:560px){.kpis{grid-template-columns:repeat(2,1fr)}main{padding:16px 16px 32px}.filters label{flex:1 1 44%}select{width:100%}}
+</style>
+</head>
+<body><main>
+<h1>Trial funnel: from enquiry to first paid lesson</h1>
+<p class="sub">Synthetic data for a one-to-one tutoring marketplace, 1 Jul 2025 to 30 Sep 2026. Hours are Bengaluru time (IST).</p>
+<div class="filters" id="filters"></div>
+<section class="kpis" id="kpis" aria-label="Key figures"></section>
+<section class="grid">
+ <div class="card c5" id="funnel"></div><div class="card c7" id="trend"></div>
+ <div class="card c7" id="hours"></div><div class="card c5" id="bands"></div>
+ <div class="card c12" id="drill"></div><div class="card c12" id="roster"></div>
+</section>
+<p class="foot">Answered within 15 minutes and median response use contacted leads with a known response time. Paid means a successful first payment, including payments later refunded. All data is synthetic. No figure comes from any company or employer.</p>
+</main><div id="tip" role="status"></div>
+<script id="payload" type="application/json">/*DATA*/</script>
+<script>
+"use strict";
+const P=JSON.parse(document.getElementById("payload").textContent),D=P.dims,N=P.n;
+const bytes=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0)),C={};for(const k in P.cols)C[k]=bytes(P.cols[k]);
+const RESP=new Uint16Array(bytes(P.resp).buffer),USD=new Float32Array(bytes(P.usd).buffer);
+const Q=D.month.map(m=>m.slice(0,4)+" Q"+Math.ceil(+m.slice(5)/3)),quarters=[...new Set(Q)];
+const S={period:quarters.at(-1),country:-1,channel:-1,subject:-1,metric:"fast",dim:"channel",table:{}};
+const BASE=quarters[0],$=(t,a={},...k)=>{const e=document.createElement(t);for(const x in a)x.startsWith("on")?e.addEventListener(x.slice(2),a[x]):x==="text"?e.textContent=a[x]:e.setAttribute(x,a[x]);k.flat().forEach(c=>c!=null&&e.append(c));return e};
+const SV=(t,a={},...k)=>{const e=document.createElementNS("http://www.w3.org/2000/svg",t);for(const x in a)x==="text"?e.textContent=a[x]:e.setAttribute(x,a[x]);k.flat().forEach(c=>c!=null&&e.append(c));return e};
+const fmt=n=>Math.round(n).toLocaleString("en-US"),pct=(x,d=1)=>isFinite(x)?(100*x).toFixed(d)+"%":"n/a",mins=x=>isFinite(x)?(x>=100?Math.round(x):(x+1e-9).toFixed(1))+" min":"n/a";
+function agg(period,extra){const inP=D.month.map((m,i)=>period==="All"||(period==="L12"?i>=3:Q[i]===period)),r=[];
+ const a={n:0,con:0,book:0,att:0,paid:0,usd:0,known:0,fast:0};
+ for(let i=0;i<N;i++){if(!inP[C.month[i]])continue;if(S.country>=0&&C.country[i]!==S.country)continue;if(S.channel>=0&&C.channel[i]!==S.channel)continue;if(S.subject>=0&&C.subject[i]!==S.subject)continue;if(extra&&!extra(i))continue;
+  a.n++;const s=C.stage[i];if(s>=2)a.con++;if(s>=3)a.book++;if(s>=4)a.att++;if(s>=5){a.paid++;a.usd+=USD[i]}if(RESP[i]!==65535){a.known++;if(RESP[i]<=150)a.fast++;r.push(RESP[i])}}
+ r.sort((x,y)=>x-y);const m=r.length;a.med=m?(m%2?r[m>>1]:(r[m/2-1]+r[m/2])/2)/10:NaN;return a}
+function group(key,size,period){const inP=D.month.map((m,i)=>period==="All"||(period==="L12"?i>=3:Q[i]===period)),g=Array.from({length:size},()=>({n:0,book:0,att:0,paid:0,usd:0,known:0,fast:0,r:[]}));
+ for(let i=0;i<N;i++){if(!inP[C.month[i]])continue;if(S.country>=0&&C.country[i]!==S.country)continue;if(S.channel>=0&&C.channel[i]!==S.channel)continue;if(S.subject>=0&&C.subject[i]!==S.subject)continue;
+  const a=g[C[key][i]],s=C.stage[i];a.n++;if(s>=3)a.book++;if(s>=4)a.att++;if(s>=5){a.paid++;a.usd+=USD[i]}if(RESP[i]!==65535){a.known++;if(RESP[i]<=150)a.fast++;a.r.push(RESP[i])}}
+ g.forEach(a=>{a.r.sort((x,y)=>x-y);const m=a.r.length;a.med=m?(m%2?a.r[m>>1]:(a.r[m/2-1]+a.r[m/2])/2)/10:NaN});return g}
+const tip=document.getElementById("tip");
+function hover(el,head,lines){const show=e=>{tip.replaceChildren($("b",{text:head}),...lines.map(l=>$("span",{text:l})));tip.style.opacity=1;const b=el.getBoundingClientRect(),x=e.clientX??b.left+b.width/2,y=e.clientY??b.top;tip.style.left=Math.max(8,Math.min(innerWidth-tip.offsetWidth-8,x+14))+"px";tip.style.top=Math.max(8,y-tip.offsetHeight-12)+"px"};
+ el.addEventListener("pointermove",show);el.addEventListener("focus",show);["pointerleave","blur"].forEach(v=>el.addEventListener(v,()=>tip.style.opacity=0));el.setAttribute("tabindex","0");el.setAttribute("role","img");el.setAttribute("aria-label",head+". "+lines.join(". "))}
+function card(id,title,note,body,tbl,before){const on=S.table[id];document.getElementById(id).replaceChildren($("div",{class:"top"},$("div",{},$("h2",{text:title}),$("p",{text:note})),tbl?$("button",{type:"button",text:on?"Show chart":"Show table","aria-pressed":!!on,onclick:()=>{S.table[id]=!on;render()}}):null),before||"",on?$("div",{class:"scroll"},table(tbl)):body)}
+const table=t=>$("table",{},$("thead",{},$("tr",{},t.head.map(h=>$("th",{text:h,scope:"col"})))),$("tbody",{},t.rows.map(r=>$("tr",{},r.map(c=>$("td",{text:c}))))));
+const nice=m=>{const p=10**Math.floor(Math.log10(m||1));return[1,2,2.5,5,10].map(x=>x*p).find(x=>x>=m)||m};
+const steps=m=>{const k=+(m/10**Math.floor(Math.log10(m)+1e-9)).toFixed(2);return k===2?4:5};
+const roundTop=(x,y,w,h,r=4)=>{r=Math.min(r,h,w/2);return`M${x},${y+h}V${y+r}Q${x},${y} ${x+r},${y}H${x+w-r}Q${x+w},${y} ${x+w},${y+r}V${y+h}Z`};
+function cols(o){const W=o.w||640,H=o.h||230,L=44,R=8,T=20,B=o.b||28,iw=W-L-R,ih=H-T-B,max=o.max||nice(Math.max(...o.data.map(d=>d.y||0))*1.02||1),bw=iw/o.data.length,w=Math.min(24,bw-2),s=SV("svg",{viewBox:`0 0 ${W} ${H}`,role:"group","aria-label":o.label});
+ if(o.shade)s.append(SV("rect",{x:L+bw*o.shade[0],y:T-14,width:bw*(o.shade[1]-o.shade[0]+1),height:ih+14,fill:"var(--gap)"}),SV("text",{x:L+bw*(o.shade[0]+o.shade[1]+1)/2,y:T-3,"text-anchor":"middle",text:"No shift",style:"fill:var(--bad);font-weight:600;font-size:11px"}));
+ const nt=o.ticks||steps(max);for(let i=0;i<=nt;i++){const v=max*i/nt,y=T+ih-ih*i/nt;s.append(SV("line",{x1:L,x2:W-R,y1:y,y2:y,stroke:i?"var(--grid)":"var(--axis)"}),SV("text",{x:L-8,y:y+4,"text-anchor":"end",text:o.tick(v)}))}
+ o.data.forEach((d,i)=>{const x=L+bw*i+(bw-w)/2,h=ih*Math.min(1,(d.y||0)/max),y=T+ih-h,g=SV("g",{class:"m"});if(h>0)g.append(SV("path",{class:"bar",d:roundTop(x,y,w,h),fill:d.color||"var(--s1)"}));g.append(SV("rect",{class:"hit",x:L+bw*i,y:T,width:bw,height:ih}));
+  if(d.cap)g.append(SV("text",{class:"v",x:x+w/2,y:y-6,"text-anchor":"middle",text:d.cap}));if(d.x!=null)d.x.split("\n").forEach((t,k)=>s.append(SV("text",{x:x+w/2,y:H-B+16+k*14,"text-anchor":"middle",text:t})));hover(g,d.head,d.lines);s.append(g)});return s}
+const METRICS={booked:["Lead to booked",a=>a.book/a.n,v=>pct(v)],paid:["Lead to paid",a=>a.paid/a.n,v=>pct(v,2)],fast:["Answered within 15 min",a=>a.fast/a.known,v=>pct(v)],med:["Median response",a=>a.med,mins],leads:["Leads",a=>a.n,fmt]};
+function trend(){const g=group("month",D.month.length,"All"),[name,f,show]=METRICS[S.metric],W=680,H=250,L=48,R=14,T=16,B=28,iw=W-L-R,ih=H-T-B,ys=g.map(f),max=nice(Math.max(...ys.filter(isFinite))*1.05),x=i=>L+iw*i/(ys.length-1),y=v=>T+ih-ih*v/max;
+ const s=SV("svg",{viewBox:`0 0 ${W} ${H}`,role:"group","aria-label":name+" by month"}),tick=v=>S.metric==="leads"?fmt(v):S.metric==="med"?String(+v.toFixed(1)):pct(v,max<.2?1:0);
+ const nt=steps(max);for(let i=0;i<=nt;i++){const v=max*i/nt;s.append(SV("line",{x1:L,x2:W-R,y1:y(v),y2:y(v),stroke:i?"var(--grid)":"var(--axis)"}),SV("text",{x:L-8,y:y(v)+4,"text-anchor":"end",text:tick(v)}))}
+ s.append(SV("path",{d:ys.map((v,i)=>isFinite(v)?(i&&isFinite(ys[i-1])?"L":"M")+x(i)+","+y(v):"").join(""),fill:"none",stroke:"var(--s1)","stroke-width":2,"stroke-linejoin":"round","stroke-linecap":"round"}));
+ D.month.forEach((m,i)=>{const lab=new Date(m+"-15").toLocaleString("en",{month:"short"});if(i%2===0)s.append(SV("text",{x:x(i),y:H-8,"text-anchor":"middle",text:lab+(i===0||m.endsWith("-01")?" "+m.slice(2,4):"")}));if(!isFinite(ys[i]))return;const k=SV("g",{class:"m"});k.append(SV("circle",{class:"bar",cx:x(i),cy:y(ys[i]),r:4.5,fill:"var(--s1)",stroke:"var(--card)","stroke-width":2}),SV("rect",{class:"hit",x:x(i)-iw/28,y:T,width:iw/14,height:ih}));if(i===0||i===ys.length-1)k.append(SV("text",{class:"v",x:x(i)+(i?6:-4),y:y(ys[i])-10,"text-anchor":i?"end":"start",text:show(ys[i])}));hover(k,show(ys[i]),[name+", "+lab+" "+m.slice(0,4),fmt(g[i].n)+" leads"]);s.append(k)});
+ const seg=$("div",{class:"seg",role:"group","aria-label":"Measure"},Object.entries(METRICS).map(([k,v])=>$("button",{type:"button","aria-pressed":S.metric===k,text:v[0],onclick:()=>{S.metric=k;render()}})));
+ card("trend",name+" by month","All 15 months. The period filter does not change this chart.",s,{head:["Month","Leads",...Object.values(METRICS).slice(0,4).map(m=>m[0])],rows:g.map((a,i)=>[D.month[i],fmt(a.n),...Object.values(METRICS).slice(0,4).map(m=>m[2](m[1](a)))])},seg)}
+function render(){const a=agg(S.period),cmp=S.period!=="All"&&S.period!=="L12"&&S.period!==BASE,b=cmp?agg(BASE):null,label=S.period==="All"?"All 15 months":S.period==="L12"?"Last 12 months":S.period;
+ const K=[["Leads",fmt(a.n),b&&a.n/b.n-1,1,"rel"],["Median first response",mins(a.med),b&&a.med-b.med,-1,"min"],["Answered within 15 min",pct(a.fast/a.known),b&&a.fast/a.known-b.fast/b.known,1,"pp"],["Lead to booked",pct(a.book/a.n),b&&a.book/a.n-b.book/b.n,1,"pp"],["Attended to paid",pct(a.paid/a.att),b&&a.paid/a.att-b.paid/b.att,1,"pp"],["Lead to paid",pct(a.paid/a.n,2),b&&a.paid/a.n-b.paid/b.n,1,"pp"]];
+ document.getElementById("kpis").replaceChildren(...K.map(([t,v,d,dir,u])=>{let txt="No comparison for this period",cl="";if(d!=null&&isFinite(d)){const z=u==="rel"?(100*d).toFixed(1)+"%":u==="pp"?(100*d).toFixed(1)+" pp":d.toFixed(1)+" min",flat=Math.abs(u==="min"?d:100*d)<.5;txt=flat?"● No change vs "+BASE:(d>0?"▲ +":"▼ ")+z+" vs "+BASE;cl=flat?"":d*dir>0?"good":"bad"}return $("div",{class:"card kpi"},$("span",{text:t}),$("b",{text:v}),$("div",{class:"d "+cl,text:txt}))}));
+ const st=[["Leads",a.n],["Connected",a.con],["Trial booked",a.book],["Trial attended",a.att],["Paid",a.paid]],W=470,rh=44,f=SV("svg",{viewBox:`0 0 ${W} ${rh*5+4}`,role:"group","aria-label":"Funnel stages"});
+ st.forEach(([t,v],i)=>{const y=i*rh+12,w=Math.max(2,(W-215)*v/(a.n||1)),g=SV("g",{class:"m"});g.append(SV("path",{class:"bar",d:`M104,${y}H${100+w}Q${104+w},${y} ${104+w},${y+4}V${y+16}Q${104+w},${y+20} ${100+w},${y+20}H104Z`,fill:"var(--s1)"}),SV("text",{x:0,y:y+15,text:t}),SV("text",{class:"v",x:112+w,y:y+15,text:fmt(v)}),SV("rect",{class:"hit",x:0,y:y-10,width:W,height:rh-4}));if(i)f.append(SV("text",{x:W,y:y+15,"text-anchor":"end",text:pct(v/st[i-1][1])+" of prev."}));hover(g,fmt(v),[t,pct(v/a.n)+" of all leads"]);f.append(g)});
+ card("funnel","Funnel, "+label,"Right column: share that continues from the stage above.",a.n?f:$("p",{class:"empty",text:"No leads match these filters."}),{head:["Stage","Count","% of leads","% of previous"],rows:st.map(([t,v],i)=>[t,fmt(v),pct(v/a.n),i?pct(v/st[i-1][1]):"-"])});
+ trend();
+ const h=group("hour",24,S.period),mk=(fn,o)=>cols({data:h.map((g,i)=>({x:i%3===0?String(i).padStart(2,"0"):null,y:fn(g),head:o.show(fn(g)),lines:[String(i).padStart(2,"0")+":00 to "+String(i).padStart(2,"0")+":59 IST",fmt(g.n)+" leads, median "+mins(g.med),P.duty[i].toFixed(1)+" advisors on duty"]})),shade:[4,5],w:680,h:165,...o});
+ card("hours","Demand and speed by hour, "+label,"Top: leads that arrived. Bottom: share answered within 15 minutes.",$("div",{},mk(g=>g.n,{tick:fmt,show:v=>fmt(v)+" leads",label:"Leads by hour",ticks:2}),mk(g=>g.known?g.fast/g.known:0,{max:1,tick:v=>pct(v,0),show:v=>pct(v)+" within 15 min",label:"Share answered within 15 minutes by hour",ticks:2})),{head:["Hour IST","Leads","Advisors on duty","Median response","Within 15 min","Lead to booked"],rows:h.map((g,i)=>[String(i).padStart(2,"0")+":00",fmt(g.n),P.duty[i].toFixed(1),mins(g.med),pct(g.fast/g.known),pct(g.book/g.n)])});
+ const bd=group("band",D.band.length,S.period).slice(0,6),bl=["Under\n5 min","5-15\nmin","15-30\nmin","30-60\nmin","1-4\nhours","Over 4\nhours"];
+ card("bands","Lead to booked by first response time, "+label,"The longer a parent waits, the fewer trials are booked.",cols({data:bd.map((g,i)=>({x:bl[i],y:g.n?g.book/g.n:0,cap:g.n?pct(g.book/g.n,0):"",head:pct(g.book/g.n)+" booked",lines:[bl[i].replace("\n"," "),fmt(g.n)+" leads",pct(g.paid/g.n,2)+" paid"]})),w:470,h:330,b:44,tick:v=>pct(v,0),label:"Lead to booked by response band"}),{head:["First response","Leads","Lead to booked","Lead to paid"],rows:bd.map((g,i)=>[bl[i].replace("\n"," "),fmt(g.n),pct(g.book/g.n),pct(g.paid/g.n,2)])});
+ const dims={channel:"Channel",country:"Country",subject:"Subject"},order=Object.keys(dims),gd=group(S.dim,D[S.dim].length,S.period).map((g,i)=>({...g,i,name:D[S.dim][i]})).filter(g=>g.n).sort((x,y)=>y.n-x.n),mx=Math.max(...gd.map(g=>g.paid/g.n),.001);
+ const drill=g=>{S[S.dim]=g.i;const nx=order.find(k=>S[k]<0);if(nx)S.dim=nx;render()};
+ const crumbs=order.filter(k=>S[k]>=0).map(k=>D[k][S[k]]).join(" › ")||"All leads";
+ const tb=$("table",{},$("thead",{},$("tr",{},[dims[S.dim],"Leads","Median response","Within 15 min","Lead to booked","Attended to paid","USD per lead","Lead to paid"].map(t=>$("th",{text:t,scope:"col"})))),$("tbody",{},gd.map(g=>{const bar=$("i");bar.style.width=100*(g.paid/g.n)/mx+"%";return $("tr",{class:"row",tabindex:0,onclick:()=>drill(g),onkeydown:e=>{if(e.key==="Enter")drill(g)}},$("td",{text:g.name}),$("td",{text:fmt(g.n)}),$("td",{text:mins(g.med)}),$("td",{text:pct(g.fast/g.known)}),$("td",{text:pct(g.book/g.n)}),$("td",{text:pct(g.paid/g.att)}),$("td",{text:"$"+(g.usd/g.n).toFixed(2)}),$("td",{},pct(g.paid/g.n,2),$("span",{class:"t"},bar)))})));
+ document.getElementById("drill").replaceChildren($("div",{class:"top"},$("div",{},$("h2",{text:"Drill down, "+label}),$("p",{text:"Select a row to filter the whole page and open the next level."}))),$("div",{class:"seg",role:"group","aria-label":"Break down by"},order.map(k=>$("button",{type:"button","aria-pressed":S.dim===k,text:"By "+dims[k].toLowerCase(),onclick:()=>{S.dim=k;render()}}))),$("p",{class:"crumb",text:crumbs}),$("div",{class:"scroll"},tb));
+ document.getElementById("roster").replaceChildren($("div",{class:"top"},$("div",{},$("h2",{text:"Roster options, replayed on Jul to Sep 2026 leads"}),$("p",{text:"Simulation, not a result. Filters do not change this table. Starting the morning shift two hours earlier needs no new hires."}))),$("div",{class:"scroll"},table({head:["Option","New hires","Median response","Within 15 min","Over 60 min","Lead to booked","Lead to paid","Change in customers"],rows:P.roster.map(r=>[r.option+". "+r.roster,r.new_hires,r.median_min.toFixed(1)+" min",r.within_15_pct.toFixed(1)+"%",r.over_60_pct.toFixed(1)+"%",r.lead_to_booked_pct.toFixed(1)+"%",r.lead_to_paid_pct.toFixed(2)+"%",r.paid_uplift_pct?"+"+r.paid_uplift_pct+"%":"Baseline"])})));
+ syncFilters()}
+const sel={};function filters(){const f=document.getElementById("filters"),mk=(k,t,opts)=>{sel[k]=$("select",{onchange:e=>{S[k]=k==="period"?e.target.value:+e.target.value;render()}},opts.map(([v,x])=>$("option",{value:v,text:x})));return $("label",{},t,sel[k])};
+ f.append(mk("period","Period",[...quarters.slice().reverse().map(q=>[q,q]),["L12","Last 12 months"],["All","All 15 months"]]),...[["country","Country"],["channel","Channel"],["subject","Subject"]].map(([k,t])=>mk(k,t,[[-1,"All"],...D[k].map((v,i)=>[i,v])])),$("button",{type:"button",text:"Reset filters",onclick:()=>{Object.assign(S,{period:quarters.at(-1),country:-1,channel:-1,subject:-1,dim:"channel"});render()}}))}
+function syncFilters(){for(const k in sel)sel[k].value=S[k]}
+filters();render();
+</script></body></html>

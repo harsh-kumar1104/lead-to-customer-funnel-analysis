@@ -1,0 +1,45 @@
+// ---------- Date table (Modeling > New table)
+Date =
+ADDCOLUMNS (
+    CALENDAR ( DATE ( 2025, 7, 1 ), DATE ( 2026, 9, 30 ) ),
+    "Month", FORMAT ( [Date], "YYYY-MM" ),
+    "Quarter", YEAR ( [Date] ) & "-Q" & ROUNDUP ( MONTH ( [Date] ) / 3, 0 )
+)
+
+// ---------- Volumes
+Leads = COUNTROWS ( lead_funnel )
+Connected = SUM ( lead_funnel[is_connected] )
+Trials Booked = SUM ( lead_funnel[is_booked] )
+Trials Attended = SUM ( lead_funnel[is_attended] )
+Paid Customers = SUM ( lead_funnel[is_paid] )
+First Package USD = SUM ( lead_funnel[gross_usd] )
+
+// ---------- Rates
+Lead to Booked % = DIVIDE ( [Trials Booked], [Leads] )
+Booked to Attended % = DIVIDE ( [Trials Attended], [Trials Booked] )
+Attended to Paid % = DIVIDE ( [Paid Customers], [Trials Attended] )
+Lead to Paid % = DIVIDE ( [Paid Customers], [Leads] )
+USD per Lead = DIVIDE ( [First Package USD], [Leads] )
+
+// ---------- Speed
+Median Response = MEDIAN ( lead_funnel[response_min] )
+
+// DAX treats a blank as 0 in comparisons, so never-contacted leads must be removed explicitly.
+Within 15 Min % =
+DIVIDE (
+    CALCULATE ( COUNTROWS ( lead_funnel ), KEEPFILTERS ( NOT ISBLANK ( lead_funnel[response_min] ) ), KEEPFILTERS ( lead_funnel[response_min] <= 15 ) ),
+    COUNT ( lead_funnel[response_min] )
+)
+
+// ---------- Year on year
+Lead to Paid % LY = CALCULATE ( [Lead to Paid %], SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+Lead to Paid YoY pp = IF ( NOT ISBLANK ( [Lead to Paid % LY] ), ( [Lead to Paid %] - [Lead to Paid % LY] ) * 100 )
+Lead to Booked % LY = CALCULATE ( [Lead to Booked %], SAMEPERIODLASTYEAR ( 'Date'[Date] ) )
+Lead to Booked YoY pp = IF ( NOT ISBLANK ( [Lead to Booked % LY] ), ( [Lead to Booked %] - [Lead to Booked % LY] ) * 100 )
+Leads YoY % = VAR LY = CALCULATE ( [Leads], SAMEPERIODLASTYEAR ( 'Date'[Date] ) ) RETURN DIVIDE ( [Leads] - LY, LY )
+
+// ---------- Trial stage
+Trials = COUNTROWS ( trial_detail )
+Completion Rate = DIVIDE ( CALCULATE ( [Trials], trial_detail[trial_status] = "Completed" ), [Trials] )
+Reminder Coverage % = DIVIDE ( CALCULATE ( [Trials], trial_detail[reminder_sent] = 1 ), [Trials] )
+Trial to Paid % = DIVIDE ( SUM ( trial_detail[is_paid] ), CALCULATE ( [Trials], trial_detail[trial_status] = "Completed" ) )
