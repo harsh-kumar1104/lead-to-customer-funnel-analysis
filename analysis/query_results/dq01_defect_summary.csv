@@ -1,0 +1,18 @@
+n,table_name,defect,affected,total_rows,pct_of_table,treatment
+1,leads,Exact duplicate rows,501,56181,0.89,Keep one row
+2,leads,Internal QA test records,64,56181,0.11,Exclude
+3,leads,"Timestamps in IST, DD/MM/YYYY (crm_v1)",2270,56181,4.04,"Parse, convert Asia/Kolkata to UTC"
+4,leads,"Timestamps in US Eastern, MM/DD/YYYY (partner_feed)",4060,56181,7.23,"Parse, convert America/New_York to UTC"
+5,leads,Missing acquisition channel,1078,56181,1.92,"Label ""Unattributed"", keep"
+6,leads,Missing learner type,3580,56181,6.37,"Label ""Unknown"", keep"
+7,leads,Missing device,2216,56181,3.94,"Label ""Unknown"", keep"
+8,contact_log,Exact duplicate rows,524,75433,0.69,Keep one row
+9,contact_log,Lead ID not in leads table (orphan),107,75433,0.14,Exclude
+10,contact_log,Call duration of 4 hours or more,70,75433,0.09,"Set duration to NULL, keep the attempt"
+11,trial_bookings,Exact duplicate rows,178,22480,0.79,Keep one row
+12,trial_bookings,Trial scheduled about a year before it was booked,34,22480,0.15,Add one year (January rollover typo)
+13,trial_bookings,Rating stored as 0 on a 1-5 scale,369,22480,1.64,Set to NULL
+14,payments,Failed attempts,415,5609,7.40,Exclude from revenue
+15,payments,"Duplicate gateway webhook (same reference, new payment ID)",51,5609,0.91,Keep first payment ID per reference
+16,payments,Missing currency,41,5609,0.73,Derive from student country
+17,payments,Discount stored as percent text,261,5609,4.65,Convert to a fraction

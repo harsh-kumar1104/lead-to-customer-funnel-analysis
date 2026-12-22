@@ -1,0 +1,6 @@
+step_no,step,q3_2025_pct,q3_2026_pct,change_pp,contribution_pct
+1,Lead to contacted,97.2,96.9,-0.3,2.9
+2,Contacted to connected,62.7,56.4,-6.3,83.8
+3,Connected to trial booked,64.0,63.2,-0.8,9.8
+4,Trial booked to attended,81.4,81.0,-0.3,3.2
+5,Attended to paid,31.3,31.3,0.0,0.3

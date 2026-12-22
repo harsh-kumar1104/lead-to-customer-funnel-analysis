@@ -1,0 +1,22 @@
+n,area,check_name,expected,actual,result
+1,Reconciliation,Raw lead rows = genuine leads + duplicates + test leads + resubmissions,56181,56181,PASS
+2,Reconciliation,Unique raw trials = clean trials,22302,22302,PASS
+3,Reconciliation,Unique successful gateway references = clean payments,5143,5143,PASS
+4,Reconciliation,Contact attempts in mart = contact attempts in core,74802,74802,PASS
+5,Reconciliation,Gross USD in mart = gross USD in core.payments,1528513.39,1528513.39,PASS
+6,Reconciliation,Payments that differ from lessons x price x (1 - discount) by more than 5 cents,0,0,PASS
+7,Labels,Leads with an unmapped country or subject,0,0,PASS
+8,Labels,Channel labels present but not mapped,0,0,PASS
+9,Labels,Roster rows with an unreadable attendance code,0,0,PASS
+10,Dates,Leads outside 1 Jul 2025 to 30 Sep 2026 (UTC),0,0,PASS
+11,Dates,Trials scheduled before they were booked,0,0,PASS
+12,Dates,Payment links sent before the trial ended,0,0,PASS
+13,Dates,Payments made before the trial started,0,0,PASS
+14,Logic,Paid leads without a completed trial,0,0,PASS
+15,Logic,Attended leads without a booking,0,0,PASS
+16,Logic,Booked leads that were never connected,0,0,PASS
+17,Logic,Payments linked to a trial that was not completed,0,0,PASS
+18,Logic,Trial and payment disagree on the lead,0,0,PASS
+19,Logic,Ratings outside 1-5,0,0,PASS
+20,Logic,Negative response times,0,0,PASS
+21,Logic,Never-contacted leads that carry a response time,0,0,PASS

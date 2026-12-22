@@ -1,0 +1,8 @@
+country,leads,share_of_leads_pct,median_response_min,within_15_min_pct,lead_to_booked_pct,lead_to_paid_pct,avg_first_package_usd,conversion_rank
+United States,29613,54.3,40.1,42.2,35.9,9.06,312,6
+United Kingdom,6113,11.2,3.9,77.1,41.2,10.27,314,2
+Canada,5845,10.7,40.6,42.5,35.6,9.20,323,5
+Australia,4445,8.1,8.1,56.9,36.5,9.04,305,7
+India,3802,7.0,4.4,71.5,38.8,11.23,139,1
+United Arab Emirates,2761,5.1,3.8,76.7,40.3,10.07,285,3
+Singapore,2001,3.7,6.1,62.1,37.2,9.30,319,4

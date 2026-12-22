@@ -1,0 +1,6 @@
+table_name,raw_rows,clean_rows
+leads,56181,54580
+contact_log,75433,74802
+trial_bookings,22480,22302
+payments,5609,5143
+advisor_roster,9008,9008

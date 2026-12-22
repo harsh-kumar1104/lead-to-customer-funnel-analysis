@@ -1,0 +1,16 @@
+subject_group,subject,leads,lead_to_booked_pct,attended_to_paid_pct,lead_to_paid_pct,usd_per_lead,value_rank_in_group
+Coding,Computer Science,5765,36.9,29.9,8.93,33.86,1
+Coding,Python,3314,35.2,29.7,8.57,26.23,2
+Languages,Spanish,4024,37.5,32.7,9.99,24.78,1
+Languages,French,1875,35.0,32.1,9.07,24.74,2
+Languages,English,4332,35.1,34.0,9.76,23.97,3
+Math,Math,11858,37.6,32.7,10.08,26.18,1
+Music,Piano,2773,35.7,29.0,8.55,26.65,1
+Music,Guitar,2403,37.6,25.6,7.91,23.76,2
+Music,Singing,1349,38.0,25.2,7.86,21.36,3
+Sciences,Chemistry,3607,37.4,31.8,9.62,27.81,1
+Sciences,Biology,2190,38.6,31.8,9.63,26.89,2
+Sciences,Physics,3867,36.8,31.4,9.13,26.87,3
+Test Prep,SAT,4080,38.0,32.7,10.05,37.09,1
+Test Prep,ACT,1285,37.2,34.2,9.65,35.81,2
+Test Prep,AP Calculus,1858,37.8,30.7,9.47,35.39,3

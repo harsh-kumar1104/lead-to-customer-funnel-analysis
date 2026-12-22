@@ -1,0 +1,7 @@
+field,distinct_spellings,expected_values
+acquisition_channel,22,6
+attendance,8,3
+contact outcome,13,6
+country,25,7
+subject,33,15
+trial_status,17,6

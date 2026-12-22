@@ -1,0 +1,5 @@
+n,lever,records_affected,max_extra_customers,realisation,expected_extra_customers,usd_per_first_package,expected_extra_usd
+1,Answer every lead within 15 minutes,15933,735,0.60,441,298.53,131618
+2,Second attempt for every missed lead,10197,414,0.50,207,298.53,61728
+3,Automatic reminder for every trial,7417,155,0.60,93,298.53,27805
+4,Payment link within 2 hours of the trial,5537,207,0.50,103,298.53,30851

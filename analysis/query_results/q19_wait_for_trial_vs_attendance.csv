@@ -1,0 +1,5 @@
+wait_band,trials,share_pct,completed_pct,student_lost_pct,completed_with_reminder_pct,completed_without_reminder_pct,reminder_coverage_pct
+1 Within 24 h,4070,18.9,81.2,15.7,82.7,79.2,58.0
+2 24-48 h,8167,37.9,79.5,17.6,82.4,75.6,57.5
+3 2-4 days,7023,32.5,74.3,22.8,77.3,70.1,58.0
+4 Over 4 days,2317,10.7,59.3,37.2,63.4,54.1,56.9

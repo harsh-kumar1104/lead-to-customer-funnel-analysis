@@ -1,0 +1,9 @@
+response_band,leads,share_pct,lead_to_connected_pct,lead_to_booked_pct,lead_to_paid_pct,usd_per_lead
+1 Within 5 min,20233,37.1,72.9,46.3,11.91,35.15
+2 5-15 min,7113,13.0,68.5,43.6,10.75,32.31
+3 15-30 min,2979,5.5,61.5,38.9,9.97,29.56
+4 30-60 min,3915,7.2,56.2,35.4,9.04,26.62
+5 1-4 hours,16950,31.1,44.2,27.8,6.96,20.75
+6 Over 4 hours,1520,2.8,37.6,23.0,6.18,18.63
+7 Never contacted,1593,2.9,0.0,0.0,0.00,0.00
+8 Time unknown,277,0.5,65.3,45.5,15.88,54.86

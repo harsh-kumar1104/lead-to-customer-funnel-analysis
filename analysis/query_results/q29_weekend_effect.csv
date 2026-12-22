@@ -1,0 +1,3 @@
+day_type,leads_per_day,advisors_present,leads_per_advisor,median_response_min,within_15_min_pct,lead_to_booked_pct
+Monday to Friday (IST),123.9,18.7,6.6,9.2,54.9,37.6
+Saturday and Sunday (IST),108.2,13.6,7.9,36.2,43.2,35.1
